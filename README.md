@@ -11,6 +11,5 @@ libXinerama libffi sdl2 sdl2_mixer"
 
 Build source and install on FreeBSD:
 ```sh
-git clone https://github.com/samuelvenable/k2s && cd k2s && gmake && su -l \
-root -c "install out/k2s /usr/local/bin; install out/k2s.res /usr/local/bin"
+git clone https://github.com/samuelvenable/k2s && cd k2s && gmake && out/k2s
 ```

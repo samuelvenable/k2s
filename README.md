@@ -15,7 +15,6 @@ libXinerama libffi sdl2 sdl2_mixer
 
 Build the game from its source code:
 ```sh
-git clone https://github.com/samuelvenable/k2s
-cd k2s
-gmake
+git clone https://github.com/samuelvenable/k2s && \
+cd k2s && gmake
 ```

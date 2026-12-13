@@ -28,7 +28,7 @@
 
 #include "estring.h"
 
-#include "apifilesystem/filesystem.h"
+#include "apifilesystem/filesystem.hpp"
 #include "tempdir/tempdir.h"
 
 namespace enigma_user {

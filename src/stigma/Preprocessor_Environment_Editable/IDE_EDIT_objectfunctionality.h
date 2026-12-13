@@ -400,7 +400,7 @@ evariant enigma::OBJ_obj_background_shark::myevent_collision_obj_baddie_barrier(
 {
   x = xprevious;
   dir =- dir;
-  image_xscale =- image_xscale;
+  image_xscale = -image_xscale;
   
   return 0;
 }
@@ -2575,7 +2575,7 @@ evariant enigma::OBJ_obj_baddie_acid_man::myevent_collision_obj_baddie_barrier()
 {
   x = xprevious;
   dir =- dir;
-  image_xscale =- image_xscale;
+  image_xscale = -image_xscale;
   
   return 0;
 }
@@ -3196,7 +3196,7 @@ evariant enigma::OBJ_obj_baddie_shark::myevent_collision_obj_baddie_barrier()
 {
   x = xprevious;
   dir =- dir;
-  image_xscale =- image_xscale;
+  image_xscale = -image_xscale;
   
   return 0;
 }

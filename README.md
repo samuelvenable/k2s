@@ -13,7 +13,7 @@ libmodplug dumb libX11 libXrandr \
 libXinerama libffi sdl2 sdl2_mixer
 ```
 
-Build the game from its source code:
+Build the game on FreeBSD:
 ```sh
 git clone https://github.com/samuelvenable/k2s && \
 cd k2s && gmake

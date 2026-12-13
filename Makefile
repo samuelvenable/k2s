@@ -123,7 +123,7 @@ MKBUILDDIR := $(shell mkdir -p "out")
 .PHONY: all clean .FORCE
 
 all: .FORCE
-	$(CP) -f "src/stigma/data.res" "out/k2s.res"
+	$(CP) -f "src/enigma/data.res" "out/k2s.res"
 ifeq ($(OS), Darwin)
 	@$(MAKE) -C "src" WORKDIR="stigma/" CODEGEN="stigma/" GMODE="Compile" GRAPHICS="OpenGL1" AUDIO="SDL" COLLISION="Precise" PLATFORM="SDL" TARGET-PLATFORM="MacOSX" CC="clang" CXX="clang++" MAKE="gmake" CXXFLAGS="-fdiagnostics-color=always" COMPILEPATH="Clang" EXTENSIONS=" Universal_System/Extensions/chdir Universal_System/Extensions/HideErrors Universal_System/Extensions/Paths Universal_System/Extensions/Alarms" OUTPUTNAME="../out/k2s" CXXFLAGS="-fdiagnostics-color=always -std=c++17 -D_REENTRANT -Wall -O3 -fno-rtti -fno-exceptions -flto -fdata-sections -ffunction-sections -fno-pie -IBridges/OpenGL -IGraphics_Systems/OpenGL-Common/ -DHIDE_DEBUG_MESSAGES -DPATH_EXT_SET -fexceptions -I. -Ienigma/"
 	install_name_tool -change /opt/local/lib/libiconv.2.dylib /usr/lib/libiconv.2.dylib "out/k2s"

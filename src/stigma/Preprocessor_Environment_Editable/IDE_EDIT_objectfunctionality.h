@@ -2364,7 +2364,7 @@ evariant enigma::OBJ_obj_baddie_acid_leak::myevent_create()
   
   {
     alarm[int(0)]= 1 + random(50);
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;
@@ -2649,7 +2649,7 @@ evariant enigma::OBJ_obj_baddie_trap_up_gen::myevent_create()
   }
   
   {
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;
@@ -2690,7 +2690,7 @@ evariant enigma::OBJ_obj_baddie_trap_down_gen::myevent_create()
   }
   
   {
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;
@@ -2731,7 +2731,7 @@ evariant enigma::OBJ_obj_baddie_trap_left_gen::myevent_create()
   
   {
     alarm[int(0)]= 1 + random(50);
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;
@@ -2795,7 +2795,7 @@ evariant enigma::OBJ_obj_baddie_trap_right_gen::myevent_create()
   
   {
     alarm[int(0)]= 1 + random(50);
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;
@@ -3071,7 +3071,7 @@ evariant enigma::OBJ_obj_window::myevent_create()
   enigma::temp_event_scope ENIGMA_PUSH_ITERATOR_AND_VALIDATE(this);
   
   {
-    sprite_index =- 1;
+    sprite_index = -1;
     
   }
   ;

@@ -513,10 +513,10 @@ evariant enigma::OBJ_obj_controller::myevent_draw()
 {
   
   {
-    if((room == rm_init_game))
+    if (room == rm_init_game)
       return 0;;
     col = c_white;
-    if((view_current == 0))
+    if (view_current == 0)
     {
       draw_set_color(c_white);
       if((instance_exists(obj_splash_screen)))

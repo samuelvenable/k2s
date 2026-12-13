@@ -1176,7 +1176,7 @@ evariant enigma::OBJ_obj_character::myevent_collision_obj_door()
 {
   
   {
-    if((enigma::glaccess(int(other))-> image_index == 1))
+    if (enigma::glaccess(int(other))->image_index == 1)
     {
       instance_create(x, y, obj_char_win);
       instance_destroy();
@@ -1744,7 +1744,7 @@ evariant enigma::OBJ_obj_charlittle::myevent_collision_obj_door()
 {
   
   {
-    if((enigma::glaccess(int(other))-> image_index == 1))
+    if (enigma::glaccess(int(other))->image_index == 1)
     {
       instance_destroy();
       

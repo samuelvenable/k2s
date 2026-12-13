@@ -1564,7 +1564,7 @@ evariant enigma::OBJ_obj_charlittle::myevent_step()
     }
     
     {
-      if((sprite_index == spr_char_walk))
+      if (sprite_index == spr_char_walk)
       {
         sprite_index = spr_char_climb;
         
@@ -1577,7 +1577,7 @@ evariant enigma::OBJ_obj_charlittle::myevent_step()
   {
     
     {
-      if((sprite_index == spr_char_climb))
+      if (sprite_index == spr_char_climb)
       {
         sprite_index = spr_char_walk;
         

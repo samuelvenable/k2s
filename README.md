@@ -13,8 +13,9 @@ libmodplug dumb libX11 libXrandr \
 libXinerama libffi sdl2 sdl2_mixer
 ```
 
-Build the source code on FreeBSD:
+Build source and install on FreeBSD:
 ```sh
 git clone https://github.com/samuelvenable/k2s && \
-cd k2s && gmake
+cd k2s && gmake && sudo install k2s /usr/local/bin && \
+sudo install k2s.res /usr/local/bin
 ```

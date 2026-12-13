@@ -3572,7 +3572,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_short::myevent_collision_obj_land_pare
 {
   
   {
-    if((image_yscale ==- 1))
+    if((image_yscale == -1))
     {
       vspeed = 0;
       alarm[int(0)]= 1 + random(20);
@@ -3680,7 +3680,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_tall::myevent_collision_obj_land_paren
 {
   
   {
-    if((image_yscale ==- 1))
+    if((image_yscale == -1))
     {
       vspeed = 0;
       alarm[int(0)]= 1 + random(20);

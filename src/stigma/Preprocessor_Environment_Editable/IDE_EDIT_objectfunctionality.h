@@ -555,7 +555,7 @@ evariant enigma::OBJ_obj_controller::myevent_draw()
       draw_set_color(c_white);
       
     }
-    if((view_current == 1))
+    if (view_current == 1)
     {
       if((instance_exists(obj_paused)|| instance_exists(obj_game_win)|| instance_exists(obj_game_lose)))
         col = c_lime;

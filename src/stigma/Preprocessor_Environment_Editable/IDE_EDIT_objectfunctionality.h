@@ -521,9 +521,9 @@ evariant enigma::OBJ_obj_controller::myevent_draw()
       draw_set_color(c_white);
       if((instance_exists(obj_splash_screen)))
       {
-        if((enigma::glaccess(int(obj_splash_screen))-> image_index == 0))
+        if (enigma::glaccess(int(obj_splash_screen))->image_index == 0)
           draw_set_color(make_color_rgb(18, 139, 120));
-        else if((enigma::glaccess(int(obj_splash_screen))-> image_index == 1))
+        else if (enigma::glaccess(int(obj_splash_screen))->image_index == 1)
           draw_set_color(make_color_rgb(250, 236, 247));
         draw_rectangle(view_xport[int(0)] - 8, view_yport[int(0)] - 8, view_xport[int(0)] + view_wport[int(0)] + 8, view_yport[int(0)] + view_hport[int(0)] + 8, 0);
         
@@ -532,13 +532,13 @@ evariant enigma::OBJ_obj_controller::myevent_draw()
       {
         if((instance_exists(obj_paused)|| instance_exists(obj_game_win)|| instance_exists(obj_game_lose)))
           col = c_lime;
-        if((room == rm_title_screen || room == rm_level_1 || room == rm_level_2))
+        if (room == rm_title_screen || room == rm_level_1 || room == rm_level_2)
           draw_sprite_tiled_ext(spr_zone_1, 0, view_xview[int(1)], view_yview[int(1)], 2, 2, col, 1);
-        if((room == rm_level_3 || room == rm_level_4))
+        if (room == rm_level_3 || room == rm_level_4)
           draw_sprite_tiled_ext(spr_zone_2, 0, view_xview[int(1)], view_yview[int(1)], 2, 2, col, 1);
-        if((room == rm_level_5 || room == rm_level_6))
+        if (room == rm_level_5 || room == rm_level_6)
           draw_sprite_tiled_ext(spr_zone_3, 0, view_xview[int(1)], view_yview[int(1)], 2, 2, col, 1);
-        if((room == rm_level_7 || room == rm_level_8 || room == rm_level_9))
+        if (room == rm_level_7 || room == rm_level_8 || room == rm_level_9)
           draw_sprite_tiled_ext(spr_zone_4, 0, view_xview[int(1)], view_yview[int(1)], 2, 2, col, 1);
         draw_set_alpha(.6);
         draw_set_color(c_black);

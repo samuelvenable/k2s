@@ -9,7 +9,7 @@ libGLU mesa-libs libogg libvorbis vorbis-tools libmodplug libX11 libXrandr \
 libXinerama libffi sdl2 sdl2_mixer"
 ```
 
-Build source and install on FreeBSD:
+Build source and launch on FreeBSD:
 ```sh
 git clone https://github.com/samuelvenable/k2s && cd k2s && gmake && out/k2s
 ```

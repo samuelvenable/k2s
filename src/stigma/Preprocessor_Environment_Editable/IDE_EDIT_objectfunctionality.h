@@ -891,7 +891,7 @@ evariant enigma::OBJ_obj_character::myevent_step()
       if((place_free(x - 8, y)))
       {
         x -= 8;
-        image_xscale =- 1;
+        image_xscale = -1;
         if((! place_free(x, y + 1)))
         {
           image_index += .5;
@@ -1448,7 +1448,7 @@ evariant enigma::OBJ_obj_charlittle::myevent_step()
       if((place_free(x - 8, y)))
       {
         x -= 8;
-        image_xscale =- 1;
+        image_xscale = -1;
         if((! place_free(x, y + 1)))
         {
           image_index += .5;
@@ -2559,7 +2559,7 @@ evariant enigma::OBJ_obj_baddie_acid_man::myevent_collision_obj_baddie_acid_man(
   {
     enigma::glaccess(int(other))-> x = enigma::glaccess(int(other))-> xprevious;
     enigma::varaccess_dir(int(other))=- 1;
-    enigma::glaccess(int(other))-> image_xscale =- 1;
+    enigma::glaccess(int(other))-> image_xscale = -1;
     
   }
   ;
@@ -3218,7 +3218,7 @@ evariant enigma::OBJ_obj_baddie_shark::myevent_collision_obj_baddie_shark()
   {
     enigma::glaccess(int(other))-> x = enigma::glaccess(int(other))-> xprevious;
     enigma::varaccess_dir(int(other))=- 1;
-    enigma::glaccess(int(other))-> image_xscale =- 1;
+    enigma::glaccess(int(other))-> image_xscale = -1;
     
   }
   ;
@@ -3521,7 +3521,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_short::myevent_create()
   enigma::temp_event_scope ENIGMA_PUSH_ITERATOR_AND_VALIDATE(this);
   
   {
-    image_xscale =- 1;
+    image_xscale = -1;
     vspeed = 8;
     
   }
@@ -3558,7 +3558,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_short::myevent_step()
   {
     vspeed += .125;
     if((vspeed >= 0))
-      image_yscale =- 1;
+      image_yscale = -1;
     if((vspeed < 0))
       image_yscale = 1;
     
@@ -3629,7 +3629,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_tall::myevent_create()
   enigma::temp_event_scope ENIGMA_PUSH_ITERATOR_AND_VALIDATE(this);
   
   {
-    image_xscale =- 1;
+    image_xscale = -1;
     vspeed = 16;
     
   }
@@ -3666,7 +3666,7 @@ evariant enigma::OBJ_obj_baddie_fire_ball_tall::myevent_step()
   {
     vspeed += .25;
     if((vspeed >= 0))
-      image_yscale =- 1;
+      image_yscale = -1;
     if((vspeed < 0))
       image_yscale = 1;
     

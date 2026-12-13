@@ -118,7 +118,7 @@ rwildcard=$(wildcard $1/$2) $(foreach d,$(wildcard $1/*),$(call rwildcard,$d,$2)
 PATH := $(eTCpath)$(PATH)
 SHELL := /bin/sh
 CP := /bin/cp
-MKBUILDDIR := $(shell mkdir -p "build")
+MKBUILDDIR := $(shell mkdir -p "out")
 
 .PHONY: all clean .FORCE
 

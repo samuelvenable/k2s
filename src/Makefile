@@ -155,9 +155,9 @@ ifeq ($(GMODE), Debug)
 		override LDFLAGS += -nopie
 	endif
 else ifeq ($(GMODE), Compile)
-	override CXXFLAGS += -Wall -s -O3 -fno-rtti -fno-exceptions -flto -fdata-sections -ffunction-sections
-	override CFLAGS += -Wall -s -O3 -flto -fno-exceptions -fdata-sections -ffunction-sections
-	override LDFLAGS += -flto -s -O3
+	override CXXFLAGS += -Wall -O3 -fno-rtti -fno-exceptions -flto -fdata-sections -ffunction-sections
+	override CFLAGS += -Wall -O3 -flto -fno-exceptions -fdata-sections -ffunction-sections
+	override LDFLAGS += -flto -O3
 
 	# Disable PIE when possible
 	ifneq ($(shell $(CC) -dumpspecs 2>/dev/null | grep -e '[^f]no-pie'),)
@@ -173,8 +173,8 @@ else ifeq ($(GMODE), Compile)
 		override LDFLAGS += -nopie
 	endif
 else
-	override CXXFLAGS += -Wall -s -O3 -fno-rtti -fno-exceptions
-	override CFLAGS += -Wall -s -O3 -fno-exceptions
+	override CXXFLAGS += -Wall -O3 -fno-rtti -fno-exceptions
+	override CFLAGS += -Wall -O3 -fno-exceptions
 	# Disable PIE when possible
 	ifneq ($(shell $(CC) -dumpspecs 2>/dev/null | grep -e '[^f]no-pie'),)
 		override CXXFLAGS += -fno-pie

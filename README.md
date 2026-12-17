@@ -6,7 +6,7 @@ Collect all the keys to succeed in this 2D platformer inspired by Manic Miner.
 ```sh
 su -l root -c "pkg update && pkg install git llvm gmake cmake pkgconf glew \
 libGLU mesa-libs libogg libvorbis vorbis-tools libmodplug libX11 libXrandr \
-libXinerama libffi sdl2 sdl2_mixer"
+libXinerama glm libffi sdl2 sdl2_mixer"
 ```
 
 - Build source and launch on FreeBSD:
